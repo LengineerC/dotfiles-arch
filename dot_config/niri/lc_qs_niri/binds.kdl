@@ -19,4 +19,5 @@ binds {
     Mod+Alt+R { spawn "qs" "-c" "lc_qs_niri" "ipc" "call" "notifications" "markAllRead"; }
     Mod+Alt+N { spawn "qs" "-c" "lc_qs_niri" "ipc" "call" "notifications" "toggle"; }
     Mod+Alt+B { spawn "qs" "-c" "lc_qs_niri" "ipc" "call" "leftsidebar" "toggle"; }
+    Mod+Shift+A repeat=false { spawn "quickshell" "-c" "lc_qs_niri" "ipc" "call" "orbit" "toggle"; }
 }
