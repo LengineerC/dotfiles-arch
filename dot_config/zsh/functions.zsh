@@ -27,12 +27,16 @@ function cx() {
 }
 
 function cxnd() {
-    local workspace="$HOME/Documents/Codex"
+  local workspace="$HOME/Documents/Codex"
+ 
+  if (( $# == 0 )); then
+      mkdir -p "$workspace"
+      command codex -C "$workspace" resume --no-daemon
+  else
+      command codex "$@" --no-daemon
+  fi
+}
 
-    if (( $# == 0 )); then
-        mkdir -p "$workspace"
-        command codex -C "$workspace" resume --no-daemon
-    else
-        command codex "$@" --no-daemon
-    fi
+function crash() {
+  sudo "/usr/share/ShellCrash/menu.sh" "$@"
 }
