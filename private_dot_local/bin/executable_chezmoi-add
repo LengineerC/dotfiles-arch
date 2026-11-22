@@ -8,6 +8,7 @@ sources=(
   ".config/zsh"
   ".config/DankMaterialShell"
   ".config/niri"
+  ".config/keyd"
   # ".local/share/fcitx5/pinyin/dictionaries"
   # ".config/quickshell/dms"
   ".local/share/fcitx5/rime/default.yaml"

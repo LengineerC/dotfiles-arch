@@ -246,7 +246,7 @@ binds {
     // Mod+Shift+Backslash { unminimize-application; }
     
     // 结合keyd实现的仿capslock切换输入法
-    XF86Tools {
+    XF86Tools repeat=false {
       spawn "fcitx5-remote" "-t"
     }
 }
