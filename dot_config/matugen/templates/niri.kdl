@@ -8,6 +8,14 @@ layout {
     insert-hint {
         color "{{colors.primary.default.hex}}80"
     }
+
+    focus-ring {
+      width 2
+      active-color   "{{colors.primary.default.hex}}"
+      inactive-color "{{colors.outline.default.hex}}"
+      urgent-color   "{{colors.error.default.hex}}"
+      active-gradient from="{{colors.primary.default.hex}}" to="{{colors.secondary.default.hex}}" angle=-135
+    }
 }
 
 overview {

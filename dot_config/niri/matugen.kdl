@@ -8,6 +8,14 @@ layout {
     insert-hint {
         color "#2a468680"
     }
+
+    focus-ring {
+      width 2
+      active-color   "#2a4686"
+      inactive-color "#747781"
+      urgent-color   "#ba1a1a"
+      active-gradient from="#2a4686" to="#555e79" angle=-135
+    }
 }
 
 overview {
