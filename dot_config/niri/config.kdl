@@ -234,7 +234,7 @@ screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d_%H-%M-%S.png"
 
 // Mod键默认的类似MacOS的窗口视图
 grid-overview {
-    default-mod-action true
+    default-mod-action false
     horizontal-gap 24
 }
 
