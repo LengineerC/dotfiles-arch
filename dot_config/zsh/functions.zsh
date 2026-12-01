@@ -23,7 +23,7 @@ function cx() {
     local workspace="$HOME/Documents/Codex"
 
     mkdir -p "$workspace"
-    command codex -C "$workspace" "$@" "resume" "--no-daemon"
+    command tformula codex -C "$workspace" "$@" "resume" "--no-daemon"
 }
 
 function cxnd() {
@@ -31,9 +31,9 @@ function cxnd() {
  
   if (( $# == 0 )); then
       mkdir -p "$workspace"
-      command codex -C "$workspace" resume --no-daemon
+      command tformula codex -C "$workspace" resume --no-daemon
   else
-      command codex "$@" --no-daemon
+      command tformula codex "$@" --no-daemon
   fi
 }
 
