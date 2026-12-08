@@ -30,3 +30,11 @@ layer-rule {
         saturation 1.2
     }
 }
+
+// Dock, menu, and previews submit their rounded blur regions in glass mode.
+layer-rule {
+    match namespace="^quickshell:dock(-menu|-preview)?$"
+    background-effect {
+        xray false
+    }
+}

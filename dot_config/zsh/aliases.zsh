@@ -22,8 +22,5 @@ alias kssh="kitten ssh"
 alias kuni="kitten unicode_input"
 alias ktrans="kitten transfer"
 
-# ninfer
-alias ninfer-start='sh -c "$HOME/Applications/Sparkle-Qwen27b-Kvmem-ninfer/start.sh --engine-only"'
-alias ninfer-stop='sh -c "$HOME/Applications/Sparkle-Qwen27b-Kvmem-ninfer/stop.sh"'
-alias ninfer-status='sh -c "$HOME/Applications/Sparkle-Qwen27b-Kvmem-ninfer/status.sh"'
-
+# qwen4
+alias qwen4="/home/lengineerc/Program/ai/qwen4-35b-on-8gb-vram-80toks/scripts/run-qwen4.sh"

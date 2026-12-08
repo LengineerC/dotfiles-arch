@@ -158,12 +158,12 @@ layer-rule {
         saturation 1.2
     }
 }
+// Toast cards request their own blur region when glass is enabled.
+// Noise and saturation here would also affect the transparent layer.
 layer-rule {
     match namespace="^quickshell:notification-toasts$"
     background-effect {
         xray false
-        noise 0.02
-        saturation 1.2
     }
 }
 
