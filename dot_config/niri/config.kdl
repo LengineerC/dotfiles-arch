@@ -116,20 +116,6 @@ input {
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
 // Remember to uncomment the node by removing "/-"!
 
-layer-rule {
-    match namespace="^quickshell$"
-    place-within-backdrop false
-}
-// Keep the clear wallpaper attached to every workspace.
-layer-rule {
-    match namespace="^quickshell:wallpaper$"
-    place-within-backdrop false
-}
-// Keep a second, blurred wallpaper stationary behind the overview.
-layer-rule {
-    match namespace="^quickshell:overview-wallpaper$"
-    place-within-backdrop true
-}
 // Blur the real workspace below Launchpad. Regular blur keeps the current
 // windows in the sample; xray would instead reveal the wallpaper buffer.
 layer-rule {
@@ -354,3 +340,5 @@ spawn-at-startup "fcitx5" "-d"
 spawn-sh-at-startup "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=niri"
 spawn-sh-at-startup "systemctl --user start clipboard-sync.service"
 // spawn-at-startup "~/.config/niri/shorin-niri/scripts/screenshot-sound.sh"
+
+include "lc_qs_niri/layout.kdl"

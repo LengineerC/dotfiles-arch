@@ -1,0 +1,25 @@
+// Managed by lc_qs_niri.
+
+layer-rule {
+    match namespace="^quickshell$"
+    place-within-backdrop false
+}
+
+layer-rule {
+    match namespace="^quickshell:wallpaper$"
+    place-within-backdrop false
+}
+
+layer-rule {
+    match namespace="^quickshell:overview-wallpaper$"
+    place-within-backdrop true
+}
+
+layout {
+    background-color "transparent"
+    empty-workspace-above-first true
+}
+
+overview {
+    backdrop-color "#f7f9ff"
+}

@@ -18,10 +18,6 @@ layout {
     }
 }
 
-overview {
-	backdrop-color "#f7f9ff"
-}
-
 recent-windows {
     highlight {
         active-color "#00639a"
