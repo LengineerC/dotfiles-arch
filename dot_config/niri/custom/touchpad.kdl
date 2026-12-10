@@ -1,4 +1,6 @@
 input {
+    proportional-pointer-mapping
+
     touchpad {
         tap
         accel-speed 0.12
