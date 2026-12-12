@@ -116,15 +116,6 @@ input {
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
 // Remember to uncomment the node by removing "/-"!
 
-// Blur the real workspace below Launchpad. Regular blur keeps the current
-// windows in the sample; xray would instead reveal the wallpaper buffer.
-layer-rule {
-    match namespace="^quickshell:launchpad-window-blur$"
-    background-effect {
-        xray false
-        blur true
-    }
-}
 // QuickShell requests blur only for the visible Bar and attached Panel
 // regions. Keep it non-xray so the glass samples the real windows below;
 // disabling the shell setting removes the requested blur region entirely.
@@ -140,8 +131,6 @@ layer-rule {
     match namespace="^quickshell:left-sidebar$"
     background-effect {
         xray false
-        noise 0.02
-        saturation 1.2
     }
 }
 // Toast cards request their own blur region when glass is enabled.

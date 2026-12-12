@@ -20,14 +20,12 @@ window-rule {
     }
 }
 
-// Spotlight supplies a rounded blur region from QML, so the compositor
-// effect follows the glass window instead of filling its transparent margins.
+// Spotlight requests blur for its visible panels. Keep layer-wide effects
+// unset so the transparent space around those panels preserves the backdrop.
 layer-rule {
     match namespace="^quickshell:spotlight$"
     background-effect {
         xray false
-        noise 0.02
-        saturation 1.2
     }
 }
 

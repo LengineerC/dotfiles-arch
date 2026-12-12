@@ -21,4 +21,5 @@ binds {
     Mod+Alt+N repeat=false { spawn "qs" "-c" "lc_qs_niri" "ipc" "call" "notifications" "toggle"; }
     Mod+Alt+B repeat=false { spawn "qs" "-c" "lc_qs_niri" "ipc" "call" "leftsidebar" "toggle"; }
     Mod+Shift+A repeat=false { spawn "quickshell" "-c" "lc_qs_niri" "ipc" "call" "orbit" "toggle"; }
+    Mod+F2 repeat=false { spawn "qs" "-c" "lc_qs_niri" "ipc" "call" "settingsWindow" "toggle"; }
 }
